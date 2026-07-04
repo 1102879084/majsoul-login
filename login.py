@@ -47,10 +47,6 @@ for i in range(acccounts):
         .send_keys(email)\
         .perform()
     sleep(3)
-    try:
-        driver.save_screenshot(f"after_email_{i+1}.png")
-    except:
-        pass
 
     ActionChains(driver)\
         .move_to_element_with_offset(screen, 350, -50)\
@@ -61,20 +57,11 @@ for i in range(acccounts):
         .send_keys(passwd)\
         .perform()
     sleep(3)
-    try:
-        driver.save_screenshot(f"after_password_{i+1}.png")
-    except:
-        pass
 
     ActionChains(driver)\
         .move_to_element_with_offset(screen, 350, 60)\
         .click()\
         .perform()
-    sleep(3)
-    try:
-        driver.save_screenshot(f"after_login_click_{i+1}.png")
-    except:
-        pass
 
     sleep(60)
     try:
